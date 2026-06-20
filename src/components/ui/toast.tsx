@@ -124,5 +124,3 @@ export {
   type ToastProps,
   type ToastActionElement,
 }
-
-export { Toast, ToastClose, ToastDescription, ToastProvider, ToastTitle, ToastViewport }
